@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 440" fill="none" stroke="#52657c" stroke-width=".95" stroke-linejoin="round">
+  <defs>
+    <pattern id="glass" width="6" height="9" patternUnits="userSpaceOnUse">
+      <rect width="6" height="9" fill="#fafafa" stroke="none"/>
+      <path d="M0 0H6M0 0V9" stroke="#8698ad" stroke-width=".75"/>
+    </pattern>
+    <pattern id="ribs" width="4" height="6" patternUnits="userSpaceOnUse">
+      <rect width="4" height="6" fill="#f2f5f8" stroke="none"/>
+      <path d="M0 0V6" stroke-width=".85"/>
+    </pattern>
+    <pattern id="floors" width="6" height="5" patternUnits="userSpaceOnUse">
+      <rect width="6" height="5" fill="#fafafa" stroke="none"/>
+      <path d="M0 0H6" stroke-width=".8"/>
+    </pattern>
+    <pattern id="dome" width="14" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 0L14 12M14 0 0 12M0 6H14" stroke-width=".65"/>
+      <circle cx="7" cy="6" r="1" fill="#52657c"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="black"/><stop offset=".22" stop-color="white"/>
+      <stop offset=".85" stop-color="white"/><stop offset="1" stop-color="black"/>
+    </linearGradient>
+    <mask id="edges"><rect width="650" height="440" fill="url(#fade)" stroke="none"/></mask>
+    <g id="block">
+      <path fill="url(#glass)" d="M0 0h42v145H0z"/>
+      <path fill="url(#ribs)" d="M42 0l13 6v139H42z"/>
+      <path d="M4 0v-5h28v5M8 0v145M34 0v145"/>
+    </g>
+    <clipPath id="city"><path d="M0 0H650V370H0Z"/></clipPath>
+  </defs>
+  <g mask="url(#edges)">
+    <g stroke="#bdc9d7" stroke-width=".7">
+      <path d="M58 207H258M202 98H532M306 57H440M410 166H634M99 285H637M70 326H626M166 132V394M318 71V412M395 26V401M500 114V398M570 177V388"/>
+      <path stroke-dasharray="3 5" d="M253 145V399M444 120V416M80 246H606M215 189H570M125 350H650"/>
+    </g>
+    <g clip-path="url(#city)">
+      <g opacity=".5">
+        <use href="#block" x="45" y="325"/><use href="#block" x="102" y="290"/>
+        <use href="#block" x="209" y="247"/><use href="#block" x="302" y="235"/>
+        <use href="#block" x="394" y="215"/><use href="#block" x="549" y="254"/>
+        <use href="#block" x="605" y="297"/>
+      </g>
+      <!-- Bank of America Plaza -->
+      <path fill="url(#glass)" d="M330 370V88l6-4V69l41-12v313z"/>
+      <path fill="url(#ribs)" d="M377 57l20 10v15l6 4v284h-26z"/>
+      <path d="M330 88l47-14 26 12M330 93l47-14 26 12M336 90v280M371 81v289M397 89v281M342 67V55l32-9 16 8v10M374 46v12M357 50V34"/>
+      <path stroke-width="2" d="M347 88v270M359 85v273M385 84v274"/>
+      <!-- Fountain Place -->
+      <path fill="url(#glass)" d="M239 370V212l44-80 36 101v137z"/>
+      <path fill="url(#ribs)" d="M283 132l36 101v137h-25V219z"/>
+      <path d="M239 212l55 7-55 69M283 132l-10 84v154M319 233l-25 63"/>
+      <path fill="url(#floors)" d="M423 370V205h7v-20h8v-13h29v13h8v20h7v165z"/>
+      <path d="M444 172v-14h16v14M452 158v-32M430 205v165M438 185v185M467 185v185M475 205v165"/>
+      <!-- Stepped roof -->
+      <path fill="url(#glass)" d="M480 370V210l40-64h17v28h10v28h10v168z"/>
+      <path fill="url(#ribs)" d="M520 146h17v28h10v28h10v168h-37z"/>
+      <path d="M480 210h40m-40 5h40m-34 0v155m26-155v155M520 174h27m-27 28h37"/>
+      <use href="#block" x="290" y="279"/><use href="#block" x="367" y="242"/>
+      <use href="#block" x="460" y="300"/><use href="#block" x="539" y="319"/>
+      <use href="#block" x="200" y="316"/>
+      <!-- Reunion Tower -->
+      <path fill="url(#ribs)" d="M156 370l4-134h13l4 134z"/>
+      <path fill="#fafafa" d="M163 370l1-134h5l1 134z"/>
+      <circle cx="166" cy="207" r="36" fill="#fafafa"/>
+      <circle cx="166" cy="207" r="36" fill="url(#dome)"/>
+      <ellipse cx="166" cy="207" rx="25" ry="36"/>
+      <ellipse cx="166" cy="207" rx="11" ry="36"/>
+      <path d="M132 196q34-12 68 0m-68 22q34 12 68 0m-59 14q25 7 50 0M137 187q29-9 58 0"/>
+      <path fill="url(#ribs)" d="M135 202q31-6 62 0v11q-31 6-62 0z"/>
+      <path d="M135 207q31-6 62 0M135 210q31-6 62 0"/>
+      <path fill="url(#floors)" d="M80 370v-23h39v-8h26v31h111v-26h55v26h92v-32h36v-11h35v43"/>
+      <path fill="#fafafa" d="M0 360h160l126-27h46l75 17h243v20H407l-75-17h-46l-126 17H0Z"/>
+      <path d="M0 364h160l126-27h46l75 17h243M0 367h160l126-27h46l75 17h243M207 370v-10h6v10m60 0v-14h6v14m60 0v-15h6v15m111 0v-9h6v9m67 0v-9h6v9"/>
+    </g>
+    <path d="M4 370H646M66 375h515M131 381h128m10 0h216m11 0h118"/>
+    <path stroke="#adbccc" d="M23 389h180m27 0h110m22 0h176m-390 8h98m35 4h164m-100 8h59m75-13h120"/>
+  </g>
+</svg>
