@@ -3,6 +3,7 @@
 @tailwind utilities;
 
 @layer base {
+  @font-face { font-family: Inter; src: url("inter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
   body { font-family: Inter, system-ui, sans-serif; @apply bg-[#fafafa] text-slate-900 antialiased; }
   h1, h2, h3 { @apply text-balance font-semibold; }
   h2 { @apply text-3xl tracking-[-.045em] sm:text-4xl; }
